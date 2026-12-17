@@ -45,10 +45,20 @@ Enter a number: 10
 Enter a number: 20
 The sum is: 30
 
+Implementation
+
+The program uses read_int to receive two user inputs. The values are stored in memory, added together, and displayed using print_int.
+
+Code Snippet call read_int mov [num1], eax
+
+call read_int mov [num2], eax
+
+mov eax, [num1] add eax, [num2] Example Output Enter a number: 10 Enter a number: 20 The sum is: 30
 Screenshot
 
 <img width="480" height="504" alt="Screenshot 2026-12-01 223606" src="https://github.com/user-attachments/assets/52a2afe5-f0b6-4be6-b2ee-42fddc966150" />
 
+Create an array containing the numbers 1 to 100 and calculate the total sum.
 
 Task 2 - Array Sum
 Objective
